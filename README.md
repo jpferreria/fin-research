@@ -44,7 +44,11 @@ uv run --no-sync fms query JFC
 uv run --no-sync fms analyze JFC
 
 # 5. Launch the local Light/Dark web dashboard at http://127.0.0.1:8765/
-uv run --no-sync fms ui --port 8765
+make start     # start server in background (or ./scripts/server.sh start)
+make status    # check server PID and URL
+make stop      # stop background server
+make restart   # restart server
+make logs      # tail recent server logs
 ```
 
 ## Raw Capture Folder Structure (`data/raw/<CODE>/<YYYY-MM-DD>/`)

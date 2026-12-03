@@ -1,6 +1,6 @@
 # FMS Data — PSE Local Research Terminal
 
-A local, SQLite-backed ingestion pipeline, quantitative trend analyzer, and modern Light/Dark web dashboard for Philippine Stock Exchange (PSE) equities exported from FirstMetroSec.
+A local, SQLite-backed ingestion pipeline, quantitative trend analyzer, and modern Light/Dark web dashboard for Philippine Stock Exchange (PSE) equities.
 
 ![FMS Data Dashboard](docs/screenshot.jpg)
 
